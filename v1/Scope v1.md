@@ -1,4 +1,3 @@
-# Scope v1
 The scope of v1 will be described in this document. All features listed in this document should be included in v1 before v1 gets launched.  
 No extra features will be added to v1 besides for the ones listed in this document. Feature requests may be made and if approved, they will be added to the scope of a certain version, which may be the current version or a future version.
 
