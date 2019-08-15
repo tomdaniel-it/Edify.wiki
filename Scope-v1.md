@@ -1,8 +1,7 @@
 The scope of v1 will be described in this document. All features listed in this document should be included in v1 before v1 gets launched.  
 No extra features will be added to v1 besides for the ones listed in this document. Feature requests may be made and if approved, they will be added to the scope of a certain version, which may be the current version or a future version.
 
-# General Features  
----  
+# General Features
 ### Access TBD through URL
 To access TBD, the user needs to alter the URL. Example: domain.com => domain.com/tbd
 
@@ -23,7 +22,6 @@ Wherever the user is inside TBD, he/she will have the option to logout and retur
 Only HTML (.html, .htm) file editing will be supported. If TBD is not able to retrieve the file of the current page (for example it being served by a progress, i.e. Node, .NET, or it being a PWA), the page will still be shown but without the option to edit (and a warning message). The same goes for unsupported file extensions, such as php files.
 
 # TBD Features
----  
 ### Edit texts
 The user will be able to edit texts, such as `p, textarea, span`, etc. Probably every tag which contains plain text. Texts may contain other tags, such as `a, img, span, strong`, etc. These tags need to be displayed and be editable for the user in a user friendly way.
 
