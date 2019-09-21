@@ -2,8 +2,9 @@ The scope of v0.1 will be described in this document. All features listed in thi
 No extra features will be added to v0.1 besides for the ones listed in this document. Feature requests may be made and if approved, they will be added to the scope of a certain version, which may be the current version or a future version.
 
 # General Features  
-### Contributing docs
-Clear documentation should be added for how to contribute.
+### ~~Contributing docs~~
+~~Clear documentation should be added for how to contribute.~~  
+_Will be added when there are contributions._
 
 ### Project board
 A project board should be set up with different columns, labels, automation of issues, etc.
