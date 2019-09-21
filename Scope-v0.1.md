@@ -15,5 +15,5 @@ Correct rules for branch protection should be set up.
 ### Project structure
 A clear project structure should be defined. A first file for each part (front-end, back-end) should already be written.
 
-### Travis CI
-Travis CI should be set up. This means running tests for each merge request and only being able to approve if the tests succeed. For front-end, this will start off with a simple eslint check. 
+### GitHub Actions CI
+GitHub Actions CI should be set up. This means running tests for each merge request and only being able to approve if the tests succeed. For front-end, this will start off with a simple eslint check and run the tests.  
